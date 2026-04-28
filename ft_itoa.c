@@ -6,12 +6,12 @@
 /*   By: dchernyk <dchernyk@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/24 11:19:56 by dchernyk          #+#    #+#             */
-/*   Updated: 2026/04/28 16:24:54 by dchernyk         ###   ########.fr       */
+/*   Updated: 2026/04/28 17:11:00 by dchernyk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
+//#include <stdio.h>
 
 static int	ilen(long nb)
 {
