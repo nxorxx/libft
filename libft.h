@@ -6,7 +6,7 @@
 /*   By: dchernyk <dchernyk@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/17 12:04:33 by dchernyk          #+#    #+#             */
-/*   Updated: 2026/04/26 12:49:31 by dchernyk         ###   ########.fr       */
+/*   Updated: 2026/04/30 15:40:40 by dchernyk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,9 @@
 # define LIBFT_H
 
 # include <stdlib.h>
+# include <stddef.h>
 # include <unistd.h>
+# include <limits.h>
 
 // ctype
 int		ft_isalpha(int c);
